@@ -12,7 +12,7 @@ If Michielcx revives the original **AggressiveAnimals**, this resource may be di
 ***
 
 ### Version Support
-** AggressiveAnimals 3.0.0** was certified for **Spigot** **1.18.1** and **Paper** **1.18.1**.
+**AggressiveAnimals 3.0.0** was certified for **Spigot** **1.18.1** and **Paper** **1.18.1**.
 
 &#128681; Only certified releases are supported.
 
