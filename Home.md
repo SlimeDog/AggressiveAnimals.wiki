@@ -1,4 +1,4 @@
-![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151028128-3e6d15bd-66e7-4517-8fe1-b9c4755d0a63.png)
+![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
 ### Overview
 **AggressiveAnimals** is based on Michielcx's original [AggressiveAnimals](https://www.spigotmc.org/resources/aggressive-animals-➤-mobs-take-revenge-1-8-1-17.76716/), which was abandoned after release 2.6 for Spigot 1.17 (2021-07-10). Credit for the original idea belongs to him.
