@@ -1,5 +1,6 @@
 ![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
+### Installation
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
 
 * Verify that your server is running a compatible version of Spigot or Paper.
