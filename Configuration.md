@@ -12,7 +12,7 @@ The configuration options may be changed to reflect your preferences
 <tr><td> enable-metrics </td><td> true </td><td> By default, the plugins collects and transmits anonymous statistics to bstats.org. Data collection may be disabled here, or generally in bStats/config.yml.</td></tr>
 <tr><td> <i>mob-type</i> </td><td> </td><td> One of the supported mob-types. </td></tr>
 <tr><td> <i>mob-type</i>.enabled </td><td> false </td> <td> Should revenge attacks by this mob-type be enabled? </td></tr>
-<tr><td> <i>mob-type</i>.speed </td><td> 1.5 </td> <td> How fast can the mob move? (1 is regular speed, 0.5 is half speed and 2 is double speed) </td></tr>
+<tr><td> <i>mob-type</i>.speed-multiplier </td><td> 1.0 </td> <td> How fast can the mob move? (for example: 1.0 is regular speed, 0.5 is half speed and 2.0 is double speed) </td></tr>
 <tr><td> <i>mob-type</i>.attack-damage </td><td> 1 </td> <td> How much damage will the mob supposed to inflict per attack? (in half-hearts) </td></tr>
 <tr><td> <i>mob-type</i>.attack-unto-death </td><td> false </td> <td> Should the mob kill the player if enough damage is inflicted? If false, the attack will stop at 1 heart </td></tr>
 <tr><td> <i>mob-type</i>.attack-speed </td><td> 10 </td> <td> How often can the mob damage the player? (in ticks) </td></tr>
