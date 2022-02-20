@@ -1,4 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/AggressiveAnimals/wiki/)<br>
+▪ [How It Works](https://github.com/SlimeDog/AggressiveAnimals/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/AggressiveAnimals/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/AggressiveAnimals/wiki/Configuration)<br>
 ▪ [Localization](https://github.com/SlimeDog/AggressiveAnimals/wiki/Localization)<br>
