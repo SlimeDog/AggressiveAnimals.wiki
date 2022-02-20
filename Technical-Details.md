@@ -3,4 +3,4 @@
 ### Under construction
 
 ### Soft dependencies
-By default, **AggressiveAnimals** is configured to ignore NPCs created by **[Citizens](https://www.spigotmc.org/resources/13811/)**, **[EliteMobs](https://www.spigotmc.org/resources/40090/)**, **[InfernalMobs](https://www.spigotmc.org/resources/2156/)**, and **[Shopkeepers](https://www.spigotmc.org/resources/80756/)**.
+By default, **AggressiveAnimals** is configured to ignore NPCs created by other plugins, such as **[Citizens](https://www.spigotmc.org/resources/13811/)**, **[EliteMobs](https://www.spigotmc.org/resources/40090/)**, **[InfernalMobs](https://www.spigotmc.org/resources/2156/)**, and **[Shopkeepers](https://www.spigotmc.org/resources/80756/)**.
