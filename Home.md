@@ -34,4 +34,4 @@ These data include:
 Data collection may be disabled in the configuration, or generally in the **bStats** configuration.
 
 We appreciate these usage statistics, and hope that you will leave them enabled.
-All information may be publicly viewed on **[bStats](https://bstats.org/plugin/bukkit/AggressiveAnimalsFork/)**.
+All information may be publicly viewed on **[bStats](https://bstats.org/plugin/bukkit/Aggressive%20Animals/14423)**.
