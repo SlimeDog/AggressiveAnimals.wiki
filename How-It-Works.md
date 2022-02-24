@@ -13,7 +13,7 @@ Whether an attack is engaged depends on a number of factors. All of these factor
 - Specific worlds may be enabled or disabled.
 
 By default:
-- Attacks will not result in death.
+- Attacks will not result in death, but will leave the victim with `attack-damage-limit` half-hearts of health.
 - Attacks will be waged by only by adult entities.
 - Managed NPCs will not engage in attacks. Recognized NPCs include those managed by Citizens, EliteMobs, InfernalMobs, and Shopkeepers.
 - Named mobs will not engage in attacks.
