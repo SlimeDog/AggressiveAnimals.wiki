@@ -1,11 +1,11 @@
 ![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
-There are two basic modes of attack for passive mob-types:
+There are two basic modes of targeting and attack:
 - If `always-aggressive: false` (the default), mobs will target a player only if attacked by the player.
-- If `always-aggressive: true`, if the player is within `acquisition-range`, mobs will target the player always.
+- If `always-aggressive: true`, mobs will target the player always if the player is within `acquisition-range`, or once targeted, within `deacquisition-range`.
 
-In either case, mobs will give chase and attack any targeted player. 
-The player can escape attacks by moving outside the `deacquisition-range`.
+Mobs will give chase and attack a targeted player, subject to the factors listed below. 
+The player can escape attacks by moving outside the `deacquisition-range`, including leaving the world.
 
 Whether an attack is engaged depends on a number of factors. All of these factors may be changed in the configuration, per mob-type.
 - The attacker must remain healthy, above the configured `attacker-health-threshold` threshold. So the player should fight back, if not prepared to run.
@@ -19,4 +19,7 @@ By default:
 - Named mobs will not engage in attacks.
 - Players will be attacked regardless of movement status. Standing, sneaking, walking, sprinting, looking, sleeping, and gliding (flying) may be individually configured.
 
-For non-passive mob-types, vanilla attack behaviors may be overridden, so that they attack based only on the configured attack conditions. This could make the world relatively passive, while still allowing retributive attacks.
+All of these factors may be changed in the configuration.
+
+For non-passive mob-types, vanilla attack behaviors may be overridden, so that they attack based only on the configured attack factors.
+This could make a world relatively passive, while still allowing retributive attacks.
