@@ -10,8 +10,8 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <table>
 <tr><td><b>command</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
 <tr><td>aggressiveanimals help</td><td>Display plugin help and command parameters</td>                             <td>aggressiveanimals.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-list">aggressiveanimals list</a></td>     <td>List configured mob-types</td><td>aggressiveanimals.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-info">aggressiveanimals info</a></td>       <td>Show information and configured worlds for a mob-type</td><td>aggressiveanimals.use</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-list">aggressiveanimals list</a></td>     <td>List configured mob-types</td><td>aggressiveanimals.list</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-info">aggressiveanimals info</a></td>       <td>Show information and configured worlds for a mob-type</td><td>aggressiveanimals.info</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-reload">aggressiveanimals reload</a></td>    <td>Reload configuration and messages</td><td>aggressiveanimals.reload</td></tr>
 </table>
 
