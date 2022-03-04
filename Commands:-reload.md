@@ -8,7 +8,7 @@
 
 ### Description
 
-The **reload** command resets **AggressiveAnimals**, based on the content of the configuration files.
+The **reload** command resets **AggressiveAnimals**, based on the content of the configuration and message files.
 
 ### Output
 
