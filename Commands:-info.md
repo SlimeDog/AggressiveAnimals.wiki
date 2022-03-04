@@ -10,7 +10,7 @@
 
 ### Description
 
-The ** info** command displays information about the configuration of the selected mob-type.
+The **info** command displays information about the configuration of the selected mob-type.
 
 ### Required parameters
 
