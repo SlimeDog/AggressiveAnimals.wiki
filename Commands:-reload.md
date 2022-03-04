@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/phd reload
+/aggressiveanimals reload
 ```
 
 ### Description
