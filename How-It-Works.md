@@ -17,6 +17,7 @@ By default:
 - Attacks will be waged by only by adult entities.
 - Managed NPCs will not engage in attacks. Recognized NPCs include those managed by Citizens, EliteMobs, InfernalMobs, and Shopkeepers.
 - Named mobs will not engage in attacks.
+- Tamed mobs will not engage in attacks.
 - Players will be attacked regardless of movement status. Standing, sneaking, walking, sprinting, looking, sleeping, and gliding (flying) may be individually configured.
 
 All of these factors may be changed in the configuration.
