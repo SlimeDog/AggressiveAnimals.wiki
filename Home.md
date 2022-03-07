@@ -10,7 +10,7 @@ This resource is released under a GPL3 license.
 ***
 
 ### Version Support
-**AggressiveAnimals 1.0.0** was certified for **Spigot** **1.18.1** and **1.18.2**, and**Paper** **1.18.1**.
+**AggressiveAnimals 1.0.0** was certified for **Spigot** **1.18.1** and **1.18.2**; and **Paper** **1.18.1** and **1.18.2**.
 
 &#128681; Only certified releases are supported.
 
