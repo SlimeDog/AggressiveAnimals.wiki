@@ -3,7 +3,8 @@
 ### Synopsis
 
 ```
-/aggressiveanimals info <mob-type>
+/aggressiveanimals info <mob-type> [ all ] [ page ]
+/aggressiveanimals info defaults [ page ]
 ```
 
 <> parameters are required.
@@ -14,17 +15,16 @@ The **info** command displays information about the configuration of the selecte
 
 ### Required parameters
 
-* mob-type
+* mob-type | defaults
 
-<!--
 ### Optional parameters
 
-None
--->
+* all
+* page (in-game only)
 
 ### Output
 
-* Configuration information for the mob-type
+* Configuration information for the mob-type. By default, only non-default values are listed. For more, specific `all`.
 
 <!--
 In-game, the next-page command is clickable.
