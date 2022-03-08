@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/aggressiveanimals list [ enabled | disabled ]
+/aggressiveanimals list [ enabled | disabled ] [ page ]
 ```
 
 ### Description
@@ -22,6 +22,7 @@ None
 ### Optional parameters
 
 * enabled | disabled
+* page (in-game only)
 
 ### Output
 
