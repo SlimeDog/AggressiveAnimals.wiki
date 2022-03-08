@@ -45,31 +45,44 @@ chicken - enabled
 Configured mobs
 axolotl - disabled
 bat - disabled
-bat - disabled
+bee - disabled
+cat - disabled
+cave_spider - disabled
 chicken - enabled
 cod - disabled
 cow - disabled
+dolphin - disabled
 donkey - disabled
+enderman - disabled
 fox - disabled
 glow_squid - disabled
-horse - disabled
+goat - disabled
+horse - disabled 
+iron_golem - disabled
+llama - disabled 
 mooshroom - disabled
 mule - disabled
 ocelot - disabled
+panda - disabled 
 parrot - disabled
 pig - disabled
+piglin - disabled
+polar_bear - disabled
 pufferfish - disabled
 rabbit - disabled
 salmon - disabled
-sheep - disabled
+sheep - disabled 
 skeleton_horse - disabled
 snow_golem - disabled
-squid - disabled
+spider - disabled
+squid - disabled 
 strider - disabled
 tropical_fish - disabled
 turtle - disabled
 villager - disabled
 wandering_trader - disabled
+wolf - disabled
+zombified_piglin - disabled
 ```
 
 ### Localization
