@@ -34,12 +34,41 @@ In-game, the next-page command is clickable.
 
 ```
 /aggro info chicken
-enabled: enabled always-aggressive: false speed-multiplier: 1.50 attack-damage: 1.00 attack-damage-limit: 2.00 attack-speed: 20.00 attack-leap-height: 0.30 acquisition-range: 16.00 deacquisition-range: 20.00 attacker-health-threshold: 5.00 age.adult: true age.baby: false ignore-npcs: true named-mobs-only: true override-targeting: false group-aggression-range: 20.00 player-movement.standing: true player-movement.sneaking: true player-movement.walking: true player-movement.sprinting: true player-movement.looking: true player-movement.sleeping: true player-movement.gliding: true enabled-worlds: all disabled-worlds: world_example
+Info for chicken
+enabled: true
+speed-multiplier: 1.5
+attack-leap-height: 0.3
+Remaining settings are defaults; type /aggro info defaults
 ```
 
 ```
 /aggro info axolotl
-enabled: disabled always-aggressive: false speed-multiplier: 1.00 attack-damage: 1.00 attack-damage-limit: 2.00 attack-speed: 20.00 attack-leap-height: 0.30 acquisition-range: 16.00 deacquisition-range: 20.00 attacker-health-threshold: 5.00 age.adult: true age.baby: false ignore-npcs: true named-mobs-only: true override-targeting: false group-aggression-range: 20.00 player-movement.standing: true player-movement.sneaking: true player-movement.walking: true player-movement.sprinting: true player-movement.looking: true player-movement.sleeping: true player-movement.gliding: true enabled-worlds: all disabled-worlds: none
+Info for axolotl all
+enabled: false
+always-aggressive: false
+speed-multiplier: 1.0
+attack-damage: 1.0
+attack-damage-limit: 2.0
+attack-speed: 20.0
+attack-leap-height: 0.3
+acquisition-range: 16.0
+deacquisition-range: 20.0
+attacker-health-threshold: 25.0
+age.adult: true
+age.baby: false
+include-npcs: false
+include-named-mobs: false
+override-targeting: false
+group-aggression-distance: 20.0
+player-movement.standing: true
+player-movement.sneaking: true
+player-movement.walking: true
+player-movement.sprinting: true
+player-movement.looking: true
+player-movement.sleeping: true
+player-movement.guiding: true
+enabled-worlds: []
+disabled-worlds: []
 ```
 
 ### Localization
