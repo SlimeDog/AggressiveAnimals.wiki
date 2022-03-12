@@ -2,7 +2,7 @@
 
 ### Localization
 
-The [current default messages file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/src/main/resources/messages.yml) may be found on [GitHub](https://github.com/SlimeDog/AggressiveAnimals/blob/master/src/main/resources/messages.yml).
+The [current default messages file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/messages.yml) may be found on [GitHub](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/messages.yml).
 The messages may be changed to reflect your preferences.
 
 **Recommendation**: Save a backup of the file before you change it.
