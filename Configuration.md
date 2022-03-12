@@ -2,7 +2,7 @@
 
 ### Configuration
 
-The fully-commented [current default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/AggressiveAnimals/blob/master/src/main/resources/config.yml).
+The fully-commented [current default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml).
 The configuration options may be changed to reflect your preferences.
 
 **Recommendation**: Save a backup of the file before you change it.
