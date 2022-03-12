@@ -22,7 +22,7 @@ By default:
 
 All of these factors may be changed in the configuration.
 
-Only the mob-types listed in the default configuration file are supported:
+Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
 all passive mob-types except bats, and all neutral mob-types.
 <!--
 For non-passive mob-types, vanilla attack behaviors may be overridden, so that they attack based only on the configured attack factors.
