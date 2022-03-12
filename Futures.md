@@ -4,4 +4,3 @@
 - Allay
 - Frog
 - Tadpole
-- Warden
