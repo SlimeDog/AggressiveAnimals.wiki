@@ -20,7 +20,7 @@ By default:
 - Tamed mobs will not engage in attacks.
 - Players will be attacked regardless of movement status. Standing, sneaking, walking, sprinting, looking, sleeping, and gliding (flying) may be individually configured.
 
-All of these factors may be changed in the configuration.
+All of these factors may be changed in the configuration, either overall (defaults) or per individual mob-type.
 
 Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
 all passive mob-types except bats, and all neutral mob-types.
