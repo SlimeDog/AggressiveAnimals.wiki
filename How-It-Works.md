@@ -1,5 +1,9 @@
 ![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
+🚩 Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
+- all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except bats
+- all [neutral mob-types](https://minecraft.fandom.com/wiki/Mob#Neutral_mobs)
+
 There are two basic modes of targeting and attack:
 - If `always-aggressive: false` (the default), mobs will target a player only if attacked by the player.
 - If `always-aggressive: true`, mobs will target the player always if the player is within `acquisition-range`, or once targeted, within `deacquisition-range`.
@@ -20,10 +24,8 @@ By default:
 - Tamed mobs will not engage in attacks.
 - Players will be attacked regardless of movement status. Standing, sneaking, walking, sprinting, looking, sleeping, and gliding (flying) may be individually configured.
 
-All of these factors may be changed in the configuration, either overall (defaults) or per individual mob-type.
+All of these attributes may be changed in the configuration, either overall (defaults) or per individual mob-type.
 
-Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
-all passive mob-types except bats, and all neutral mob-types.
 <!--
 For non-passive mob-types, vanilla attack behaviors may be overridden, so that they attack based only on the configured attack factors.
 This could make a world relatively passive, while still allowing retributive attacks.
