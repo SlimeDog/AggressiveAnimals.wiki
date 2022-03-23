@@ -1,5 +1,7 @@
 ![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
+**AggressiveAnimals** allows passive and neutral mob-types to become aggressive.
+
 🚩 Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
 - all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except bats
 - all [neutral mob-types](https://minecraft.fandom.com/wiki/Mob#Neutral_mobs)
@@ -13,7 +15,7 @@ The player can escape attacks by moving outside the `deacquisition-range`, inclu
 
 Whether an attack is engaged depends on a number of factors. All of these factors may be changed in the configuration, per mob-type.
 - The attacker must remain healthy, above the configured `attacker-health-threshold` threshold. So the player should fight back, if not prepared to run.
-- Others of the same mob-type who are within `group-aggression-range` of the attacker may engage in a melee attack.
+- Others of the same mob-type who are within `group-aggression-range` of the attacker may engage in a coordinated attack.
 - Specific worlds may be enabled or disabled.
 
 By default:
