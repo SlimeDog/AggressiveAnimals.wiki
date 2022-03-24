@@ -4,3 +4,7 @@
 - Allay
 - Frog
 - Tadpole
+
+### Add the ability to configure attack profiles of hostile mob-types
+- Ignore vanilla profiles
+- Support retribution-only profiles
