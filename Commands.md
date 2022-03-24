@@ -6,7 +6,8 @@ All commands may be run at the console.
 If permissions are explicitly granted,
 commands may be run in-game.
 Players have no permissions by default; all permissions default to <b>OP</b>.
-**bmap** may be used as an alias for **biomeremap**.
+
+**aggro** may be used as an alias for **aggressiveanimals**.
 <table>
 <tr><td><b>command</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
 <tr><td>aggressiveanimals help</td><td>Display plugin help and command parameters</td>                             <td>aggressiveanimals.use</td></tr>
