@@ -5,6 +5,10 @@ Only the mob-types listed in the [default configuration file](https://github.com
 - all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except bats
 - all [neutral mob-types](https://minecraft.fandom.com/wiki/Mob#Neutral_mobs)
 
+### Anomalies due to peculiarities in vanilla AI
+- Bats do not target players (or other entities).
+- Llamas attack by spitting, do not chase, and do not sustain attacks reliably.
+
 ### Soft dependencies
 By default, **AggressiveAnimals** is configured to ignore NPCs created by other plugins, such as **[Citizens](https://www.spigotmc.org/resources/13811/)**, **[EliteMobs](https://www.spigotmc.org/resources/40090/)**, **[InfernalMobs](https://www.spigotmc.org/resources/2156/)**, and **[Shopkeepers](https://www.spigotmc.org/resources/80756/)**.
 
@@ -12,5 +16,5 @@ By default, **AggressiveAnimals** is configured to ignore NPCs created by other 
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
-<tr><td> <i>pending</i> </td><td> 17.0.2  </td><td> 1.18.2-3454   </td><td> 1.18.2-237 </td></tr>
+<tr><td> <i>pending</i> </td><td> 17.0.2  </td><td> 1.18.2-3465   </td><td> 1.18.2-267 </td></tr>
 </table>
