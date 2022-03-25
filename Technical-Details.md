@@ -8,6 +8,7 @@ Only the mob-types listed in the [default configuration file](https://github.com
 ### Anomalies due to peculiarities in vanilla AI
 - Bats do not target players (or other entities).
 - Llamas attack by spitting, do not chase, and do not sustain attacks reliably.
+- Rabbits flee in random directions when harmed, which may limit their ability to chase and attack reliably.
 
 ### Soft dependencies
 By default, **AggressiveAnimals** is configured to ignore NPCs created by other plugins, such as **[Citizens](https://www.spigotmc.org/resources/13811/)**, **[EliteMobs](https://www.spigotmc.org/resources/40090/)**, **[InfernalMobs](https://www.spigotmc.org/resources/2156/)**, and **[Shopkeepers](https://www.spigotmc.org/resources/80756/)**.
