@@ -14,7 +14,7 @@ Mobs will give chase and attack a targeted player, subject to the factors listed
 The player can escape attacks by moving outside the `deacquisition-range`, including leaving the world.
 
 Whether an attack is engaged depends on a number of factors. All of these factors may be changed in the configuration, per mob-type.
-- The attacker must remain healthy, above the configured `attacker-health-threshold` threshold. So the player should fight back, if not prepared to run.
+- The attacker must remain healthy, above the configured `attacker-health-threshold`. So the player should fight back, if not prepared to run.
 - Others of the same mob-type who are within `group-aggression-range` of the attacker may engage in a coordinated attack.
 - Specific worlds may be enabled or disabled.
 
