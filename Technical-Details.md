@@ -18,7 +18,7 @@ By default, **AggressiveAnimals** is configured to ignore NPCs created by other 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
 <tr><td> 2022-06-16 </td><td> 17.0.3  </td><td> 1.19-3528     </td><td> 1.19-24    </td></tr>
-<tr><td> 2022-03-16 </td><td> 17.0.2  </td><td> 1.18.2-3497   </td><td> 1.18.2-379 </td></tr>
+<tr><td> 2022-06-16 </td><td> 17.0.2  </td><td> 1.18.2-3497   </td><td> 1.18.2-379 </td></tr>
 </table>
 
 ### Certification platforms for AggressiveAnimals 1.0.0
