@@ -11,3 +11,5 @@
 ▪ [FAQ](https://github.com/SlimeDog/AggressiveAnimals/wiki/FAQ)<br>
 ▪ [Technical Details](https://github.com/SlimeDog/AggressiveAnimals/wiki/Technical-Details)<br>
 ▪ [Futures](https://github.com/SlimeDog/AggressiveAnimals/wiki/Futures)<br>
+
+<a href="https://www.spigotmc.org/resources/100934/">![download-on-spigot](https://user-images.githubusercontent.com/17748923/187102011-b72e0f1d-ba74-4cb2-a69e-46f48cb364b5.png)</a>
