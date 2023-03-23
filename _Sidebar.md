@@ -16,5 +16,4 @@
 <a href="https://modrinth.com/plugin/aggressiveanimals">![download-on-modrinth](https://user-images.githubusercontent.com/17748923/218833785-00aa845a-64d3-41c1-aa59-bc68316be5d2.png)</a><br>
 <a href="https://www.spigotmc.org/resources/100934/">![download-on-spigot](https://user-images.githubusercontent.com/17748923/187102011-b72e0f1d-ba74-4cb2-a69e-46f48cb364b5.png)</a><br>
 
-![bStats Servers](https://img.shields.io/bstats/servers/14423)<br>
 <a target="_blank" href="https://paypal.me/RAMcIntosh">![$Donate](https://user-images.githubusercontent.com/17748923/77035741-b7d71f00-696a-11ea-99ec-5cdc07a9bfc4.gif)</a>
