@@ -3,6 +3,7 @@
 ▪ [Installation](https://github.com/SlimeDog/AggressiveAnimals/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/AggressiveAnimals/wiki/Configuration)<br>
 ▪ [Localization](https://github.com/SlimeDog/AggressiveAnimals/wiki/Localization)<br>
+&nbsp;&nbsp; ▫ [list](https://github.com/SlimeDog/AggressiveAnimals/wiki/Formatting-Codes)<br>
 ▪ [Commands & Perms](https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands)<br> 
 &nbsp;&nbsp; ▫ [list](https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-list)<br>
 &nbsp;&nbsp; ▫ [info](https://github.com/SlimeDog/AggressiveAnimals/wiki/Commands:-info)<br>
