@@ -3,6 +3,8 @@
 The [current default messages file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/messages.yml) may be found on [GitHub](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/messages.yml).
 The messages may be changed to reflect your preferences.
 
+**AggressiveAnimals** supports both legacy and MiniMessage formats. See [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes) for more information.
+
 **Recommendation**: Save a backup of the file before you change it.
 
 ### How to
