@@ -10,6 +10,9 @@ This resource is released under a GPL3 license.
 ***
 
 ### Version Support
+**AggressiveAnimals 1.4.0** was certified for **Paper** **1.19.4** and **Spigot** **1.19.4**.
+See [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes) for more information.
+
 **AggressiveAnimals 1.3.0** was certified for **Spigot** **1.19.4** and **Paper** **1.19.4**.
 
 **AggressiveAnimals 1.2.0** was certified for **Spigot** **1.19.3** and **Paper** **1.19.3**. It should work on **1.18.2** and **1.19.2**, but was not tested.
