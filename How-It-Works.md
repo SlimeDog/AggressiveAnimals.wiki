@@ -25,6 +25,8 @@ By default:
 - Named mobs will not engage in attacks.
 - Tamed mobs will not engage in attacks.
 - Players will be attacked regardless of movement status. Standing, sneaking, walking, sprinting, looking, sleeping, and gliding (flying) may be individually configured.
+- If mobs belong to a (scoreboard) team, team members will not be attacked (as of 1.5.0).
+- Aquatic mobs will attack only in water (as of 1.5.0).
 
 All of these attributes may be changed in the configuration, either overall (defaults) or per individual mob-type.
 
