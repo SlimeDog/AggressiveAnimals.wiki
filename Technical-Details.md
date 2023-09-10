@@ -13,6 +13,13 @@ Only the mob-types listed in the [default configuration file](https://github.com
 ### Soft dependencies
 By default, **AggressiveAnimals** is configured to ignore NPCs created by other plugins, such as **[Citizens](https://www.spigotmc.org/resources/13811/)**, **[EliteMobs](https://www.spigotmc.org/resources/40090/)**, **[InfernalMobs](https://www.spigotmc.org/resources/2156/)**, and **[Shopkeepers](https://www.spigotmc.org/resources/80756/)**.
 
+### Certification platforms for AggressiveAnimals 1.6.1
+
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td> 2023-09-10 </td><td> 20.0.2   </td><td> 1.20.1-3869   </td><td> 1.20.1-172 </td></tr>
+</table>
+
 ### Certification platforms for AggressiveAnimals 1.5.2
 
 <table>
@@ -20,32 +27,11 @@ By default, **AggressiveAnimals** is configured to ignore NPCs created by other 
 <tr><td> 2023-07-19 </td><td> 20.0.1   </td><td> 1.20.1-3835   </td><td> 1.20.1-83  </td></tr>
 </table>
 
-### Certification platforms for AggressiveAnimals 1.5.0
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
-<tr><td> 2023-07-13 </td><td> 20.0.1   </td><td> 1.20.1-3828   </td><td> 1.20.1-79  </td></tr>
-</table>
-
-### Certification platforms for AggressiveAnimals 1.4.2
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
-<tr><td> 2023-06-15 </td><td> 20.0.1   </td><td> 1.20.1-3804   </td><td> 1.20.1-20  </td></tr>
-</table>
-
 ### Certification platforms for AggressiveAnimals 1.4.0
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
 <tr><td> 2023-05-10 </td><td> 20      </td><td> 1.19.4-3744   </td><td> 1.19.4-527 </td></tr>
-</table>
-
-### Certification platforms for AggressiveAnimals 1.3.0
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
-<tr><td> 2023-01-02 </td><td> 19      </td><td> 1.19.4-3693   </td><td> 1.19.4-466 </td></tr>
 </table>
 
 ### Certification platforms for AggressiveAnimals 1.2.0
