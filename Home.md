@@ -25,8 +25,7 @@ Messages support both legacy and MiniMessage formats. See [Formatting Codes](htt
 
 **AggressiveAnimals** will not be backported to support previous Spigot/Paper versions, or other variants. Please don't ask.
 
-&#128681; Only certified releases are supported.
-
+&#128681; Only the latest certified release for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
 ***
 
 ### Metrics
