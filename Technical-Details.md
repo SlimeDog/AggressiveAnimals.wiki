@@ -29,4 +29,4 @@ By default, **AggressiveAnimals** is configured to ignore NPCs created by other 
 <tr><td> 1.0.0 </td><td> 2022-03-24 </td><td> 17.0.2  </td><td> 1.18.1-3443   </td><td> 1.18.1-216 </td></tr>
 </table>
 
-🚩 Reminder: Only the latest [certified release](https://github.com/SlimeDog/AggressiveAnimals/wiki#version-support) for each platform is supported. Please update to the latest certified MobColors release and platform release, before proceeding.
+🚩 Reminder: Only the latest [certified release](https://github.com/SlimeDog/AggressiveAnimals/wiki#version-support) for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
