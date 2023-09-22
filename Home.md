@@ -10,24 +10,9 @@ This resource is released under a GPL3 license.
 ***
 
 ### Version Support
-**AggressiveAnimals 1.6.1** was certified for **Paper** **1.20.1** and **Spigot** **1.20.1**.
+See [Technical Details](https://github.com/SlimeDog/AggressiveAnimals/wiki/Technical-Details) for a list of certified versions and platforms.
 
-**AggressiveAnimals 1.4.0** was certified for **Paper** **1.19.4** and **Spigot** **1.19.4**.<br>
-Messages support both legacy and MiniMessage formats. See [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes) for more information.
-
-**AggressiveAnimals 1.3.0** was certified for **Spigot** **1.19.4** and **Paper** **1.19.4**.
-
-<!--
-**AggressiveAnimals 1.2.0** was certified for **Spigot** **1.19.3** and **Paper** **1.19.3**. It should work on **1.18.2** and **1.19.2**, but was not tested.
--->
-
-**AggressiveAnimals 1.1.0** was certified for **Spigot** **1.18.2** <!-- and **1.19.2**;--> and **Paper** **1.18.2**<!-- and **1.19.2** -->.
-
-<!--
-**AggressiveAnimals 1.0.0** was certified for **Spigot** **1.18.1** and **1.18.2**; and **Paper** **1.18.1** and **1.18.2**.
--->
-
-**AggressiveAnimals** will not be backported to support previous Spigot/Paper versions, or other variants. Please don't ask.
+🚩 Only the latest [certified release](https://github.com/SlimeDog/AggressiveAnimals/wiki#version-support) for each platform is supported. Please update to the latest certified AggressiveAnimals release and platform release, before proceeding.
 
 &#128681; Only the latest certified release for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
 ***
