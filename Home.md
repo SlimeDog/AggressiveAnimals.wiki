@@ -12,7 +12,7 @@ This resource is released under a GPL3 license.
 ### Version Support
 See [Technical Details](https://github.com/SlimeDog/AggressiveAnimals/wiki/Technical-Details) for a list of certified versions and platforms.
 
-🚩 Only the latest [certified release](https://github.com/SlimeDog/AggressiveAnimals/wiki#version-support) for each platform is supported. Please update to the latest certified AggressiveAnimals release and platform release, before proceeding.
+🚩 Only the latest certified release for each platform is supported. Please update to the latest certified AggressiveAnimals release and platform release, before proceeding.
 
 &#128681; Only the latest certified release for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
 ***
