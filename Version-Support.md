@@ -23,4 +23,4 @@
 -->
 </table>
 
-🚩 Reminder: Only the latest [certified release](https://github.com/SlimeDog/AggressiveAnimals/wiki#version-support) for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
+🚩 Only the latest [certified release](https://github.com/SlimeDog/AggressiveAnimals/wiki#version-support) for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
