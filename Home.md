@@ -1,5 +1,12 @@
 ![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
+### Version Support
+See [Technical Details](https://github.com/SlimeDog/AggressiveAnimals/wiki/Technical-Details) for a list of certified versions and platforms.
+
+🚩 Only the latest certified release for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
+
+***
+
 ### Overview
 **AggressiveAnimals** is based on Michielcx's original [resource](https://www.spigotmc.org/resources/aggressive-animals-➤-mobs-take-revenge-1-8-1-17.76716/), which was abandoned after release 2.6 for Spigot 1.17 (2021-07-10). Credit for the idea belongs to him.
 
@@ -7,14 +14,6 @@ Unfortunately, the original source code was not public, so this resource was cre
 
 This resource is released under a GPL3 license.
 
-***
-
-### Version Support
-See [Technical Details](https://github.com/SlimeDog/AggressiveAnimals/wiki/Technical-Details) for a list of certified versions and platforms.
-
-🚩 Only the latest certified release for each platform is supported. Please update to the latest certified AggressiveAnimals release and platform release, before proceeding.
-
-&#128681; Only the latest certified release for each platform is supported. Please update to the latest certified **AggressiveAnimals** release and platform release, before proceeding.
 ***
 
 ### Metrics
