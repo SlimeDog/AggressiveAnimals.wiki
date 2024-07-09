@@ -1,6 +1,6 @@
 ![AggressiveAnimals-overview-large](https://user-images.githubusercontent.com/17748923/151051409-d6a571d5-eb48-4068-a1d5-310da9df9377.png)
 
-### 🛑 End Of Life for SlimeDog/AggressiveAnimals
+### 🛑 [End Of Life for SlimeDog/AggressiveAnimals](https://github.com/SlimeDog/AggressiveAnimals/wiki/End-of-Life)
 
 ### Version Support
 See [Version Support](https://github.com/SlimeDog/AggressiveAnimals/wiki/Version-Support) for a list of certified versions and platforms.
