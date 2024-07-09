@@ -1,3 +1,4 @@
+🛑 [End of Life](https://github.com/SlimeDog/AggressiveAnimals/wiki/End-of-Life)<br><br>
 ▪ [Overview](https://github.com/SlimeDog/AggressiveAnimals/wiki/)<br>
 ▪ [Version Support](https://github.com/SlimeDog/AggressiveAnimals/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/AggressiveAnimals/wiki/How-It-Works)<br>
