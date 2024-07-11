@@ -2,11 +2,12 @@
 
 ### Supported mob-types
 Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
-- all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except bats
+- all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except armadillos and bats
 - all [neutral mob-types](https://minecraft.fandom.com/wiki/Mob#Neutral_mobs)
 
 ### Anomalies due to peculiarities in vanilla AI
-- Bats do not target players (or other entities).
+- Armadillos would target players even when `state:idle` (ie., rolled up), and are not supported.
+- Bats do not target players (or other entities), and are not supported.
 - Llamas attack by spitting, do not chase, and do not sustain attacks reliably.
 - Rabbits flee in random directions when harmed, which may limit their ability to chase and attack reliably.
 
