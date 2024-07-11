@@ -13,6 +13,10 @@ Completed tasks:
 - Archived SlimeDog/AggressiveAnimals Github repository
 - Removed SlimeDog/AggressiveAnimals from Modrinth                              
 
+Support:
+- Developer support is not available following end-of-life
+- Community support may be available on the [SpigotMC discussion thread](https://www.spigotmc.org/threads/aggressive-animals.551290/page-99999)
+
 Support for future Minecraft versions:
 - SlimeDog/AggressiveAnimals may (or may not) require updates to work on future Minecraft versions
 - Anyone may fork AggressiveAnimals to support future Minecraft versions, or for any other purpose permitted under the GPL3 license
