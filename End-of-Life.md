@@ -15,7 +15,7 @@ Completed tasks:
 
 Support:
 - Developer support is not available following end-of-life
-- Community support may be available on the [SpigotMC discussion thread](https://www.spigotmc.org/threads/aggressive-animals.551290/page-99999)
+- Community support may be available on the [SpigotMC discussion thread](https://www.spigotmc.org/threads/aggressive-animals.551290/unread)
 
 Support for future Minecraft versions:
 - SlimeDog/AggressiveAnimals may (or may not) require updates to work on future Minecraft versions
