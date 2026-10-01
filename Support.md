@@ -36,7 +36,7 @@ It is free and easy, and makes tracking issues so much easier.
 
 The conversation will go much faster in the original post includes
 
-* the Spigot version
+* the Paper version (or Spigot version prior to AggressiveAnimals 2.0.0)
 * the **AggressiveAnimals** version
 * any changes to the configuration (different from the defaults)
 * any **AggressiveAnimals**-related messages from the console/log or in-game, especially ERROR or WARN messages
