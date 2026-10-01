@@ -2,7 +2,7 @@
 
 ### Supported mob-types
 Only the mob-types listed in the [default configuration file](https://github.com/SlimeDog/AggressiveAnimals/blob/master/main/src/main/resources/config.yml) are supported:
-- all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except armadillos and bats
+- all [passive mob-types](https://minecraft.fandom.com/wiki/Mob#Passive_mobs) except bats
 - all [neutral mob-types](https://minecraft.fandom.com/wiki/Mob#Neutral_mobs)
 
 ### Anomalies due to peculiarities in vanilla AI
