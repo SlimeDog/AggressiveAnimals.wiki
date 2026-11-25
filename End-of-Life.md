@@ -2,9 +2,9 @@
 
 ### 🛑 End Of Life for SlimeDog/AggressiveAnimals
 
-SlimeDog/AggressiveAnimals reached end-of-life on 2024-07-09
+SlimeDog/AggressiveAnimals for Paper is updated occasionally. See [State of Play](https://github.com/SlimeDog/State-Of-Play/) for latest information.
 
-Completed tasks:
+SlimeDog/AggressiveAnimals for Spigot reached end-of-life on 2024-07-09. Completed tasks:
 - Updated SlimeDog/AggressiveAnimals to support Paper and Spigot 1.20.6 and 1.21
 - Posted end-of-life notices
   - `Overview` page of SlimeDog/AggressiveAnimals on Hangar
